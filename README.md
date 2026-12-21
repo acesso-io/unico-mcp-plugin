@@ -127,8 +127,8 @@ this repository or in your configuration.
 
 ## Support and security
 
-<!-- TODO: add the public support contact and the security reporting channel before release. -->
-TODO: support contact and security reporting channel to be confirmed.
+For help with Unico MCP, or to report a security issue, contact Unico through the
+[Unico help center](https://help.unico.io/hc).
 
 ## License
 
