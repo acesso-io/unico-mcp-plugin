@@ -132,5 +132,4 @@ TODO: support contact and security reporting channel to be confirmed.
 
 ## License
 
-<!-- TODO: choose a license (add a LICENSE file and the "license" field in plugin.json). The directory blocks submission without one. -->
-TODO: license to be confirmed.
+This plugin wrapper is released under the [MIT License](LICENSE). The Unico MCP server and the Unico name and logo are not covered by it.

@@ -9,6 +9,7 @@
   },
   "homepage": "https://developer.unico.io",
   "repository": "https://github.com/acesso-io/unico-mcp-plugin",
+  "license": "MIT",
   "logo": "assets/logo.png",
   "keywords": [
     "unico",
