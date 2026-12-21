@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.unico/unico-mcp",
+  "description": "Manage your Unico account and start Human Token identity verifications.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/acesso-io/unico-mcp-plugin",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.unico.app/mcp"
+    }
+  ]
+}

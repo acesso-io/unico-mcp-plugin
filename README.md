@@ -76,6 +76,29 @@ Or add this to `~/.cursor/mcp.json`:
 }
 ```
 
+### VS Code and GitHub Copilot
+
+Unico MCP is published in the [MCP Registry](https://registry.modelcontextprotocol.io) as
+`app.unico/unico-mcp`. Install it from the MCP server gallery, or add this to
+`.vscode/mcp.json`:
+
+```json
+{
+  "servers": {
+    "unico": {
+      "type": "http",
+      "url": "https://mcp.unico.app/mcp"
+    }
+  }
+}
+```
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/acesso-io/unico-mcp-plugin
+```
+
 ### Other MCP clients
 
 Point any client that supports remote MCP servers over Streamable HTTP at
