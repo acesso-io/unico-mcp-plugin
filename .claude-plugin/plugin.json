@@ -1,0 +1,15 @@
+{
+  "name": "unico-mcp",
+  "displayName": "Unico MCP",
+  "version": "1.0.0",
+  "description": "Connect Claude to your Unico account: read your products, flows, branches, verification processes and access keys, manage API access keys and journey settings, and start Human Token verifications.",
+  "author": {
+    "name": "Unico",
+    "url": "https://unico.io"
+  },
+  "homepage": "https://developer.unico.io",
+  "repository": "https://github.com/acesso-io/unico-mcp-plugin",
+  "keywords": ["unico", "human-token", "identity-verification", "biometrics", "kyc", "mcp"],
+  "documentationUrl": "https://developer.unico.io",
+  "privacyPolicyUrl": "https://devcenter.unico.io/privacy/usa/policies/privacy-notice"
+}
