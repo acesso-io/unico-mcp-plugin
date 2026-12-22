@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "unico": {
+      "type": "http",
+      "url": "https://mcp.unico.app/mcp"
+    }
+  }
+}

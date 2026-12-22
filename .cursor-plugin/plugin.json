@@ -25,6 +25,6 @@
     "identity-verification",
     "mcp"
   ],
-  "mcpServers": "./mcp.json",
+  "mcpServers": "./.cursor-plugin/mcp.json",
   "rules": "rules/"
 }
