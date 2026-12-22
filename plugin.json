@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "unico-mcp",
+  "version": "1.0.1",
+  "description": "Manage your Unico account and start Human Token identity verifications.",
+  "author": {
+    "name": "Unico",
+    "url": "https://unico.io"
+  },
+  "homepage": "https://developer.unico.io",
+  "repository": "https://github.com/acesso-io/unico-mcp-plugin",
+  "license": "MIT",
+  "keywords": ["unico", "human-token", "identity-verification", "biometrics", "kyc", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Unico MCP",
+        "shortDescription": "Identity checks with Unico",
+        "longDescription": "Connect ChatGPT to your Unico account: read your products, flows, branches, verification processes and access keys, manage API access keys and journey settings, and start Human Token verifications.",
+        "developerName": "Unico",
+        "logo": "./assets/logo.png",
+        "websiteURL": "https://unico.io",
+        "supportURL": "https://help.unico.io/hc",
+        "privacyPolicyURL": "https://devcenter.unico.io/privacy/usa/policies/privacy-notice"
+      }
+    }
+  }
+}
