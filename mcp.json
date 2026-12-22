@@ -2,7 +2,17 @@
   "mcpServers": {
     "unico": {
       "type": "http",
-      "url": "https://mcp.unico.app/mcp"
+      "url": "https://mcp.unico.app/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.unico.app/mcp-auth/authorize",
+            "tokenUrl": "https://mcp.unico.app/mcp-auth/token",
+            "client": { "mode": "cimd" }
+          }
+        }
+      }
     }
   }
 }
