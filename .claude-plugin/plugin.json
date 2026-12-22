@@ -1,7 +1,7 @@
 {
   "name": "unico-mcp",
   "displayName": "Unico MCP",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connect Claude to your Unico account: read your products, flows, branches, verification processes and access keys, manage API access keys and journey settings, and start Human Token verifications.",
   "author": {
     "name": "Unico",

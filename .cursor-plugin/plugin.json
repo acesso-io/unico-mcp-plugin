@@ -1,7 +1,7 @@
 {
   "name": "unico-mcp",
   "displayName": "Unico MCP",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Manage your Unico account and start Human Token identity verifications.",
   "author": {
     "name": "Unico",
