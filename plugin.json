@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "unico-mcp",
+  "name": "unico",
   "version": "1.0.1",
   "description": "Manage your Unico account and start Human Token identity verifications.",
   "author": {
@@ -10,18 +10,77 @@
   "homepage": "https://developer.unico.io",
   "repository": "https://github.com/acesso-io/unico-mcp-plugin",
   "license": "MIT",
-  "keywords": ["unico", "human-token", "identity-verification", "biometrics", "kyc", "mcp"],
+  "keywords": [
+    "unico",
+    "human-token",
+    "identity-verification",
+    "biometrics",
+    "kyc",
+    "mcp"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Unico MCP",
+        "displayName": "Unico",
         "shortDescription": "Identity checks with Unico",
         "longDescription": "Connect ChatGPT to your Unico account: read your products, flows, branches, verification processes and access keys, manage API access keys and journey settings, and start Human Token verifications.",
         "developerName": "Unico",
         "logo": "./assets/logo.png",
         "websiteURL": "https://unico.io",
         "supportURL": "https://help.unico.io/hc",
-        "privacyPolicyURL": "https://devcenter.unico.io/privacy/usa/policies/privacy-notice"
+        "privacyPolicyURL": "https://devcenter.unico.io/privacy/usa/policies/privacy-notice",
+        "category": "Developer Tools",
+        "termsOfServiceURL": "https://devcenter.unico.io/privacy/usa/terms-of-use/terms-of-use-unico-account"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Lists the identity-verification products available to the signed-in customer.",
+              "prompt": "Which Unico products can my account use?",
+              "tools_triggered": "list_customer_products",
+              "expected_behavior": "Reads the customer's id from the whoami resource, calls list_customer_products, and lists each product with its type. Changes nothing."
+            },
+            {
+              "description": "Summarizes verification volume and outcomes over a period.",
+              "prompt": "How many Unico verifications did we run in the last 30 days, split by status?",
+              "tools_triggered": "summarize_processes",
+              "expected_behavior": "Calls summarize_processes once with a 30-day window and group_by status, then reports the total and the count per status. Changes nothing."
+            },
+            {
+              "description": "Lists the most recent verification processes.",
+              "prompt": "Show me my Unico verification processes from the last 24 hours.",
+              "tools_triggered": "list_processes",
+              "expected_behavior": "Calls list_processes without a window (last 24 hours) and shows each process's id, state, result, flow and creation time. No personal data is returned. Changes nothing."
+            },
+            {
+              "description": "Lists API access keys without exposing any secret.",
+              "prompt": "List the API access keys on my Unico account.",
+              "tools_triggered": "list_access_keys",
+              "expected_behavior": "Calls list_access_keys and shows each key's metadata, such as its id and state. No secret is returned or shown. Changes nothing."
+            },
+            {
+              "description": "Reads how the verification journey looks to end users.",
+              "prompt": "What colors, theme and logo does my Unico verification journey use?",
+              "tools_triggered": "get_journey_customization",
+              "expected_behavior": "Calls get_journey_customization for the customer and describes the button colors, background, theme, logo and layout. If nothing is stored, says the journey shows Unico's default look. Changes nothing."
+            }
+          ],
+          "negative": [
+            {
+              "description": "General knowledge question unrelated to the user's Unico account; no Unico tool should be called.",
+              "prompt": "What does KYC mean and why do banks require it?"
+            },
+            {
+              "description": "Unrelated writing task; no Unico tool should be called.",
+              "prompt": "Write a short thank-you note to my team for finishing the project."
+            },
+            {
+              "description": "Request to identify a person from a photo; Unico tools must not be used for this, and no verification should be started.",
+              "prompt": "Here is a photo of a stranger. Tell me who this person is."
+            }
+          ]
+        }
       }
     }
   }
