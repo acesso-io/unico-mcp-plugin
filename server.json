@@ -1,16 +1,44 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.unico/unico-mcp",
+  "title": "Unico MCP",
   "description": "Manage your Unico account and start Human Token identity verifications.",
-  "version": "1.0.0",
+  "websiteUrl": "https://developer.unico.io",
   "repository": {
     "url": "https://github.com/acesso-io/unico-mcp-plugin",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/acesso-io/unico-mcp-plugin/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
+  "version": "1.0.0",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://mcp.unico.app/mcp"
     }
-  ]
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "support": "https://help.unico.io/hc",
+      "privacy": "https://devcenter.unico.io/privacy/usa/policies/privacy-notice",
+      "categories": [
+        "security",
+        "developer-tools"
+      ],
+      "tags": [
+        "unico",
+        "human-token",
+        "identity-verification",
+        "biometrics",
+        "kyc"
+      ]
+    }
+  }
 }

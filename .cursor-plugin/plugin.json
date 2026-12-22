@@ -25,5 +25,6 @@
     "identity-verification",
     "mcp"
   ],
-  "mcpServers": "./mcp.json"
+  "mcpServers": "./mcp.json",
+  "rules": "rules/"
 }
