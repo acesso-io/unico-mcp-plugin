@@ -1,0 +1,10 @@
+---
+description: Use Unico MCP for Unico account operations and to add Human Token identity verification to an application.
+alwaysApply: false
+---
+
+Use the Unico MCP server when the task involves a Unico account: products, flows, branches, verification processes and their results, API access keys, journey branding and allowed domains, or adding Unico Human Token identity verification to an application.
+
+Connect through `https://mcp.unico.app/mcp`. The user signs in with their own Unico account in the browser; do not ask for a Unico API key or token to connect. Every action runs with the signed-in user's own Unico permissions.
+
+Before writing code that integrates Human Token, read the server's integration guide resource and follow it. The application being built never calls the MCP server: it calls Unico's API from its own backend with an access key.

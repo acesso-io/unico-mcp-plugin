@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "unico-mcp",
+  "displayName": "Unico MCP",
+  "version": "1.0.0",
+  "description": "Manage your Unico account and start Human Token identity verifications.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Add Unico Human Token face verification to the sign-up flow of my app",
+    "List my Unico verification processes from the last 24 hours and tell me how many were approved",
+    "Create a sandbox access key for my Unico account"
+  ],
+  "author": {
+    "name": "Unico",
+    "url": "https://unico.io"
+  },
+  "homepage": "https://developer.unico.io",
+  "repository": "https://github.com/acesso-io/unico-mcp-plugin",
+  "license": "MIT",
+  "keywords": [
+    "unico",
+    "human-token",
+    "identity-verification",
+    "biometrics",
+    "kyc",
+    "mcp"
+  ]
+}

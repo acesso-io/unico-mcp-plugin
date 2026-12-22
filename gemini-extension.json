@@ -4,7 +4,8 @@
   "description": "Connect Gemini CLI to your Unico account through Unico MCP.",
   "mcpServers": {
     "unico": {
-      "httpUrl": "https://mcp.unico.app/mcp"
+      "httpUrl": "https://mcp.unico.app/mcp",
+      "trust": false
     }
   }
 }

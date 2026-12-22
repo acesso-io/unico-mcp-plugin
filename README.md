@@ -78,6 +78,8 @@ Or add this to `~/.cursor/mcp.json`:
 
 ### VS Code and GitHub Copilot
 
+[Add to VS Code](https://vscode.dev/redirect/mcp/install?name=unico&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.unico.app%2Fmcp%22%7D)
+
 Unico MCP is published in the [MCP Registry](https://registry.modelcontextprotocol.io) as
 `app.unico/unico-mcp`. Install it from the MCP server gallery, or add this to
 `.vscode/mcp.json`:
@@ -99,10 +101,35 @@ Unico MCP is published in the [MCP Registry](https://registry.modelcontextprotoc
 gemini extensions install https://github.com/acesso-io/unico-mcp-plugin
 ```
 
+### OpenAI Codex
+
+```bash
+codex mcp add unico --url https://mcp.unico.app/mcp
+```
+
+### Antigravity
+
+This repository is also an Antigravity plugin (`.antigravity-plugin/plugin.json` and
+`mcp_config.json`).
+
 ### Other MCP clients
 
 Point any client that supports remote MCP servers over Streamable HTTP at
-`https://mcp.unico.app/mcp`.
+`https://mcp.unico.app/mcp`. For a client that only runs local servers, use the
+`mcp-remote` bridge:
+
+```json
+{
+  "mcpServers": {
+    "unico": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote@latest", "https://mcp.unico.app/mcp"]
+    }
+  }
+}
+```
+
+AI agents installing Unico MCP for a user can follow [llms-install.md](llms-install.md).
 
 ## Sign in
 
